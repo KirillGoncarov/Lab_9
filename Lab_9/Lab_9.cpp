@@ -8,7 +8,7 @@ int main()
 {
     setlocale(LC_ALL, "RU");
     //II.1.	УПРАЖНЕНИЕ 1
-    /*char st[5+1];
+    char st[5+1];
     char a;
 
     for (int i = 0; i < 5; i++) {
@@ -58,10 +58,10 @@ int main()
 
         }
         
-    }*/
+    }
 
     //Для std::string
-    /*string rs;
+    string rs;
     cin >> rs;
   
     cout << "Выберите номер функции (С): 1 2 3" << endl;
@@ -87,7 +87,7 @@ int main()
             return 0;
         }
 
-    }*/
+    }
 
     //II.4.	УПРАЖНЕНИЕ 4
     

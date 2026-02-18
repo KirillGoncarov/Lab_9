@@ -8,6 +8,9 @@ int main()
 {
     setlocale(LC_ALL, "RU");
     //II.1.	УПРАЖНЕНИЕ 1
+
+    cout << "Введите строку по символьно" << endl;
+
     char st[5+1];
     char a;
 
@@ -40,7 +43,7 @@ int main()
             cout << len << endl;
 
         }
-        else {
+        else if(n == 3){
             cout << "Сравнение" << endl;
             char st_2[5 + 1];
             char a;
@@ -60,6 +63,8 @@ int main()
         
     }
 
+
+    cout << "Введите строку для std::string" << endl;
     //Для std::string
     string rs;
     cin >> rs;
@@ -80,7 +85,7 @@ int main()
             cout << rs.capacity() << endl;
             
         }
-        else {
+        else if(n_2 == 3){
             
             cout << "Очистка" << endl;
             rs.clear();
